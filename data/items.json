@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Todos",
+    "description": "/dashboard",
+    "slug": "all",
+    "id": 1
+  },
+  {
+    "name": "Autos",
+    "description": "/dashboard",
+    "slug": "auto",
+    "id": 2
+  },
+  {
+    "name": "Salud",
+    "description": "/dashboard",
+    "slug": "salud",
+    "id": 3
+  },
+  {
+    "name": "Hogar",
+    "description": "/dashboard",
+    "slug": "hogar",
+    "id": 4
+  }
+  ]

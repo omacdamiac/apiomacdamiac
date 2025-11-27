@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "omac dami222",
+    "email": "juan@email.com",
+    "edad": 28,
+    "createdAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "nombre": "nuevo",
+    "email": "nuevo@emai.com",
+    "edad": 42,
+    "createdAt": "2025-11-16T03:48:20.298Z"
+  },
+  {
+    "id": 3,
+    "nombre": "nuevo2",
+    "email": "nuevo2@emai.com",
+    "edad": 42,
+    "createdAt": "2025-11-16T03:50:54.631Z"
+  },
+  {
+    "id": 4,
+    "nombre": "nuevco2",
+    "email": "nuevoc2@emai.com",
+    "edad": 42,
+    "createdAt": "2025-11-16T03:53:30.717Z"
+  }
+]

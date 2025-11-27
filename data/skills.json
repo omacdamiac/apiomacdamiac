@@ -1,0 +1,80 @@
+[
+    {
+      "id": 1,
+      "icon": "angular.svg",
+      "name": "Angular",
+      "show": true
+    },
+    {
+      "id": 2,
+      "icon": "bootstrap.png",
+      "name": "Bootstrap",
+      "show": true
+    },
+    {
+      "id": 3,
+      "icon": "css3.svg",
+      "name": "Css",
+      "show": true
+    },
+    {
+      "id": 4,
+      "icon": "figma.svg",
+      "name": "Figma",
+      "show": true
+    },
+    {
+      "id": 5,
+      "icon": "github.svg",
+      "name": "Github",
+      "show": true
+    },
+    {
+      "id": 6,
+      "icon": "html5.svg",
+      "name": "Html",
+      "show": true
+    },
+    {
+      "id": 7,
+      "icon": "javascript.svg",
+      "name": "Javascript",
+      "show": true
+    },
+    {
+      "id": 8,
+      "icon": "node.webp",
+      "name": "Node.",
+      "show": true
+    },
+    {
+      "id": 9,
+      "icon": "react.svg",
+      "name": "React",
+      "show": true
+    },
+    {
+      "id": 10,
+      "icon": "sass.png",
+      "name": "Sass",
+      "show": true
+    },
+    {
+      "id": 11,
+      "icon": "tailwind.svg",
+      "name": "Tailwind",
+      "show": true
+    },
+    {
+      "id": 12,
+      "icon": "typescript.svg",
+      "name": "Typescript",
+      "show": true
+    },
+    {
+      "id": 13,
+      "icon": "visual-studio.svg",
+      "name": "Visual code",
+      "show": true
+    }
+  ]

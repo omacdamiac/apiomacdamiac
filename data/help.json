@@ -1,0 +1,79 @@
+[
+    {
+      "id": 1,
+      "name": "Node",
+      "icon": "node.webp",
+      "link": "https://nodejs.org/en/download",
+      "show": true
+    },
+    {
+      "id": 2,
+      "name": "Postman",
+      "icon": "postman.webp",
+      "link": "https://www.postman.com/",
+      "show": true
+    },
+    {
+      "id": 3,
+      "name": "Notepad",
+      "icon": "notepad.png",
+      "link": "https://notepad-plus-plus.org/downloads/",
+      "show": true
+    },
+    {
+      "id": 4,
+      "name": "Vs code",
+      "icon": "visual-studio.svg",
+      "link": "https://code.visualstudio.com/Download",
+      "show": true
+    },
+    {
+      "id": 5,
+      "name": "Git",
+      "icon": "git.png",
+      "link": "https://git-scm.com/install/windows",
+      "show": true
+    },
+    {
+      "id": 6,
+      "name": "Brave",
+      "icon": "brave.svg",
+      "link": "https://brave.com/es/",
+      "show": true
+    },
+    {
+      "id": 7,
+      "name": "Firefox",
+      "icon": "firefox.webp",
+      "link": "https://www.firefox.com/es-ES/",
+      "show": true
+    },
+    {
+      "id": 8,
+      "name": "Opera",
+      "icon": "opera.png",
+      "link": "https://www.opera.com/es-419/mini",
+      "show": true
+    },
+    {
+      "id": 9,
+      "name": "Chrome",
+      "icon": "chrome.svg",
+      "link": "https://www.google.com/intl/es_us/chrome/",
+      "show": true
+    },
+    {
+      "id": 10,
+      "name": "Claude",
+      "icon": "claude.png",
+      "link": "https://claude.ai/new",
+      "show": true
+    },
+    {
+      "id": 11,
+      "name": "Xampp",
+      "icon": "xampp.svg",
+      "link": "https://www.apachefriends.org/es/download.html",
+      "show": true
+    }
+  ]

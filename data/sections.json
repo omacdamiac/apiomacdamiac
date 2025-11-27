@@ -1,0 +1,42 @@
+[
+    {
+      "id": 1,
+      "name": "header",
+      "active": false
+    },
+    {
+      "id": 2,
+      "name": "info",
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "skills",
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "tips",
+      "active": false
+    },
+    {
+      "id": 5,
+      "name": "form",
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "help",
+      "active": false
+    },
+    {
+      "id": 7,
+      "name": "shop",
+      "active": true
+    },
+    {
+      "id": 8,
+      "name": "footer",
+      "active": true
+    }
+  ]
